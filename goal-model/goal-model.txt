@@ -1,0 +1,668 @@
+{
+  "actors": [
+    {
+      "id": "actor-gospl",
+      "text": "GOSPL Platform",
+      "type": "istar.Agent",
+      "x": 50,
+      "y": 40,
+      "customProperties": {
+        "Description": "Shareholder Governance Platform (Goals 1\u20134)"
+      },
+      "nodes": [
+        {
+          "id": "g0",
+          "text": "G0: Enable Flexible, Accurate & Compliant AGM Voting",
+          "type": "istar.Goal",
+          "x": 1150,
+          "y": 55,
+          "customProperties": {
+            "ID": "G0",
+            "Source": "PIBA; S09"
+          }
+        },
+        {
+          "id": "g1",
+          "text": "G1: Support Flexible Shareholder Voting",
+          "type": "istar.Goal",
+          "x": 250,
+          "y": 185,
+          "customProperties": {
+            "ID": "G1",
+            "Source": "PIBA Problem/Benefit 1; S01, S02"
+          }
+        },
+        {
+          "id": "t1_2",
+          "text": "T1.2: Confirm Recorded Votes",
+          "type": "istar.Task",
+          "x": 85,
+          "y": 315,
+          "customProperties": {
+            "ID": "T1.2",
+            "Source": "S01-C05"
+          }
+        },
+        {
+          "id": "g1_1",
+          "text": "G1.1: Cast & Revise Votes Before Deadline",
+          "type": "istar.Goal",
+          "x": 345,
+          "y": 315,
+          "customProperties": {
+            "ID": "G1.1",
+            "Source": "PIBA Benefit 1; S01-C04"
+          }
+        },
+        {
+          "id": "t1_1a",
+          "text": "T1.1a: Submit / Revise Single Ballot",
+          "type": "istar.Task",
+          "x": 100,
+          "y": 450,
+          "customProperties": {
+            "ID": "T1.1a",
+            "Source": "S01-C01, S01-C04"
+          }
+        },
+        {
+          "id": "t1_1b",
+          "text": "T1.1b: Execute Bulk & Split Voting",
+          "type": "istar.Task",
+          "x": 295,
+          "y": 450,
+          "customProperties": {
+            "ID": "T1.1b",
+            "Source": "S02-C02, S02-C04"
+          }
+        },
+        {
+          "id": "g2",
+          "text": "G2: Enable Real-Time Proxy Delegation",
+          "type": "istar.Goal",
+          "x": 825,
+          "y": 185,
+          "customProperties": {
+            "ID": "G2",
+            "Source": "PIBA Problem/Benefit 2; S02, S03"
+          }
+        },
+        {
+          "id": "t2_1",
+          "text": "T2.1: Assign Scoped Power of Attorney",
+          "type": "istar.Task",
+          "x": 635,
+          "y": 345,
+          "customProperties": {
+            "ID": "T2.1",
+            "Source": "PIBA Idea 1; S02-C01"
+          }
+        },
+        {
+          "id": "t2_3",
+          "text": "T2.3: Revoke Delegation & Notify Proxy",
+          "type": "istar.Task",
+          "x": 830,
+          "y": 345,
+          "customProperties": {
+            "ID": "T2.3",
+            "Source": "PIBA Benefit 2; S03-C03"
+          }
+        },
+        {
+          "id": "t2_2",
+          "text": "T2.2: Validate Delegation Authority",
+          "type": "istar.Task",
+          "x": 1025,
+          "y": 345,
+          "customProperties": {
+            "ID": "T2.2",
+            "Source": "S02-C01, S03-C02, S05-C03"
+          }
+        },
+        {
+          "id": "g3",
+          "text": "G3: Ensure Accurate Voting Power Allocation",
+          "type": "istar.Goal",
+          "x": 1415,
+          "y": 185,
+          "customProperties": {
+            "ID": "G3",
+            "Source": "PIBA Problem/Benefit 3; S01-C02, S05-C03, S08-C01"
+          }
+        },
+        {
+          "id": "t3_2",
+          "text": "T3.2: Verify Shareholder Eligibility",
+          "type": "istar.Task",
+          "x": 1225,
+          "y": 345,
+          "customProperties": {
+            "ID": "T3.2",
+            "Source": "S01-C02, S05-C03"
+          }
+        },
+        {
+          "id": "t3_1",
+          "text": "T3.1: Load Shareholding & Ownership Data",
+          "type": "istar.Task",
+          "x": 1425,
+          "y": 345,
+          "customProperties": {
+            "ID": "T3.1",
+            "Source": "S05-C03, S08-C01"
+          }
+        },
+        {
+          "id": "r3_1",
+          "text": "R3.1: Share Registry Records",
+          "type": "istar.Resource",
+          "x": 1435,
+          "y": 465,
+          "customProperties": {
+            "ID": "R3.1",
+            "Source": "PIBA Idea 2; S08-C01"
+          }
+        },
+        {
+          "id": "t3_3",
+          "text": "T3.3: Compute Share-Class Weighted Votes",
+          "type": "istar.Task",
+          "x": 1625,
+          "y": 345,
+          "customProperties": {
+            "ID": "T3.3",
+            "Source": "PIBA Benefit 3; S01-C02"
+          }
+        },
+        {
+          "id": "g4",
+          "text": "G4: Enforce Veto Rights & Compliant Tallying",
+          "type": "istar.Goal",
+          "x": 2100,
+          "y": 185,
+          "customProperties": {
+            "ID": "G4",
+            "Source": "PIBA Problem/Benefit 4 & Idea 4; S05, S06, S07"
+          }
+        },
+        {
+          "id": "t4_1",
+          "text": "T4.1: Validate Veto Eligibility & Window",
+          "type": "istar.Task",
+          "x": 1825,
+          "y": 345,
+          "customProperties": {
+            "ID": "T4.1",
+            "Source": "PIBA Problem/Benefit 4"
+          }
+        },
+        {
+          "id": "t4_2",
+          "text": "T4.2: Apply Veto & Rules in Tally",
+          "type": "istar.Task",
+          "x": 2015,
+          "y": 345,
+          "customProperties": {
+            "ID": "T4.2",
+            "Source": "PIBA Idea 2; S05-C06, S06-C02"
+          }
+        },
+        {
+          "id": "t4_4",
+          "text": "T4.4: Provide Evidence for Verification",
+          "type": "istar.Task",
+          "x": 2205,
+          "y": 345,
+          "customProperties": {
+            "ID": "T4.4",
+            "Source": "S05-C06, S07-C01"
+          }
+        },
+        {
+          "id": "t4_3",
+          "text": "T4.3: Log Immutable Audit Trail",
+          "type": "istar.Task",
+          "x": 2395,
+          "y": 345,
+          "customProperties": {
+            "ID": "T4.3",
+            "Source": "PIBA Idea 4; S02-C03, S06-C03"
+          }
+        },
+        {
+          "id": "qg2",
+          "text": "QG2: Simplicity & Usability",
+          "type": "istar.Quality",
+          "x": 200,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG2",
+            "Source": "S01-C01; S01 vs S02 conflict"
+          }
+        },
+        {
+          "id": "qg1",
+          "text": "QG1: Voting Flexibility",
+          "type": "istar.Quality",
+          "x": 545,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG1",
+            "Source": "PIBA Benefits 1 & 2; S01-C04"
+          }
+        },
+        {
+          "id": "qg3",
+          "text": "QG3: Timely Result Finalization",
+          "type": "istar.Quality",
+          "x": 825,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG3",
+            "Source": "S05-C04; S01/S03 vs S05 conflict"
+          }
+        },
+        {
+          "id": "qg4",
+          "text": "QG4: Legal & Procedural Compliance",
+          "type": "istar.Quality",
+          "x": 1120,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG4",
+            "Source": "S06-C02, S09 Validity"
+          }
+        },
+        {
+          "id": "qg5",
+          "text": "QG5: Voting Accuracy & Integrity",
+          "type": "istar.Quality",
+          "x": 1860,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG5",
+            "Source": "PIBA Benefits 3 & 4; S07-C01, S09 Accuracy"
+          }
+        },
+        {
+          "id": "qg7",
+          "text": "QG7: Confidentiality & Privacy",
+          "type": "istar.Quality",
+          "x": 2255,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG7",
+            "Source": "S01-C06; Conflict S01-S03 vs S06/S07"
+          }
+        },
+        {
+          "id": "qg6",
+          "text": "QG6: Auditability & Transparency",
+          "type": "istar.Quality",
+          "x": 2450,
+          "y": 600,
+          "customProperties": {
+            "ID": "QG6",
+            "Source": "PIBA Idea 4; S02-C03, S06-C03"
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [],
+  "links": [
+    {
+      "id": "lnk-g1-g0",
+      "type": "istar.AndRefinementLink",
+      "source": "g1",
+      "target": "g0"
+    },
+    {
+      "id": "lnk-g2-g0",
+      "type": "istar.AndRefinementLink",
+      "source": "g2",
+      "target": "g0"
+    },
+    {
+      "id": "lnk-g3-g0",
+      "type": "istar.AndRefinementLink",
+      "source": "g3",
+      "target": "g0"
+    },
+    {
+      "id": "lnk-g4-g0",
+      "type": "istar.AndRefinementLink",
+      "source": "g4",
+      "target": "g0"
+    },
+    {
+      "id": "lnk-t1_2-g1",
+      "type": "istar.AndRefinementLink",
+      "source": "t1_2",
+      "target": "g1"
+    },
+    {
+      "id": "lnk-g1_1-g1",
+      "type": "istar.AndRefinementLink",
+      "source": "g1_1",
+      "target": "g1"
+    },
+    {
+      "id": "lnk-t1_1a-g1_1",
+      "type": "istar.OrRefinementLink",
+      "source": "t1_1a",
+      "target": "g1_1"
+    },
+    {
+      "id": "lnk-t1_1b-g1_1",
+      "type": "istar.OrRefinementLink",
+      "source": "t1_1b",
+      "target": "g1_1"
+    },
+    {
+      "id": "lnk-t2_1-g2",
+      "type": "istar.AndRefinementLink",
+      "source": "t2_1",
+      "target": "g2"
+    },
+    {
+      "id": "lnk-t2_2-g2",
+      "type": "istar.AndRefinementLink",
+      "source": "t2_2",
+      "target": "g2"
+    },
+    {
+      "id": "lnk-t2_3-g2",
+      "type": "istar.AndRefinementLink",
+      "source": "t2_3",
+      "target": "g2"
+    },
+    {
+      "id": "lnk-t3_1-g3",
+      "type": "istar.AndRefinementLink",
+      "source": "t3_1",
+      "target": "g3"
+    },
+    {
+      "id": "lnk-t3_2-g3",
+      "type": "istar.AndRefinementLink",
+      "source": "t3_2",
+      "target": "g3"
+    },
+    {
+      "id": "lnk-t3_3-g3",
+      "type": "istar.AndRefinementLink",
+      "source": "t3_3",
+      "target": "g3"
+    },
+    {
+      "id": "lnk-r3_1-t3_1",
+      "type": "istar.NeededByLink",
+      "source": "r3_1",
+      "target": "t3_1"
+    },
+    {
+      "id": "lnk-t4_1-g4",
+      "type": "istar.AndRefinementLink",
+      "source": "t4_1",
+      "target": "g4"
+    },
+    {
+      "id": "lnk-t4_2-g4",
+      "type": "istar.AndRefinementLink",
+      "source": "t4_2",
+      "target": "g4"
+    },
+    {
+      "id": "lnk-t4_3-g4",
+      "type": "istar.AndRefinementLink",
+      "source": "t4_3",
+      "target": "g4"
+    },
+    {
+      "id": "lnk-t4_4-g4",
+      "type": "istar.AndRefinementLink",
+      "source": "t4_4",
+      "target": "g4"
+    },
+    {
+      "id": "c-t1_1a-qg2",
+      "type": "istar.ContributionLink",
+      "source": "t1_1a",
+      "target": "qg2",
+      "label": "help"
+    },
+    {
+      "id": "c-t1_1b-qg2",
+      "type": "istar.ContributionLink",
+      "source": "t1_1b",
+      "target": "qg2",
+      "label": "hurt"
+    },
+    {
+      "id": "c-g1_1-qg1",
+      "type": "istar.ContributionLink",
+      "source": "g1_1",
+      "target": "qg1",
+      "label": "make"
+    },
+    {
+      "id": "c-t2_1-qg1",
+      "type": "istar.ContributionLink",
+      "source": "t2_1",
+      "target": "qg1",
+      "label": "make"
+    },
+    {
+      "id": "c-t2_3-qg1",
+      "type": "istar.ContributionLink",
+      "source": "t2_3",
+      "target": "qg1",
+      "label": "help"
+    },
+    {
+      "id": "c-t2_3-qg3",
+      "type": "istar.ContributionLink",
+      "source": "t2_3",
+      "target": "qg3",
+      "label": "hurt"
+    },
+    {
+      "id": "c-t2_2-qg4",
+      "type": "istar.ContributionLink",
+      "source": "t2_2",
+      "target": "qg4",
+      "label": "help"
+    },
+    {
+      "id": "c-t3_2-qg4",
+      "type": "istar.ContributionLink",
+      "source": "t3_2",
+      "target": "qg4",
+      "label": "help"
+    },
+    {
+      "id": "c-t3_3-qg5",
+      "type": "istar.ContributionLink",
+      "source": "t3_3",
+      "target": "qg5",
+      "label": "make"
+    },
+    {
+      "id": "c-t4_1-qg5",
+      "type": "istar.ContributionLink",
+      "source": "t4_1",
+      "target": "qg5",
+      "label": "help"
+    },
+    {
+      "id": "c-t4_2-qg5",
+      "type": "istar.ContributionLink",
+      "source": "t4_2",
+      "target": "qg5",
+      "label": "make"
+    },
+    {
+      "id": "c-t4_4-qg5",
+      "type": "istar.ContributionLink",
+      "source": "t4_4",
+      "target": "qg5",
+      "label": "help"
+    },
+    {
+      "id": "c-t4_4-qg7",
+      "type": "istar.ContributionLink",
+      "source": "t4_4",
+      "target": "qg7",
+      "label": "hurt"
+    },
+    {
+      "id": "c-t4_3-qg7",
+      "type": "istar.ContributionLink",
+      "source": "t4_3",
+      "target": "qg7",
+      "label": "hurt"
+    },
+    {
+      "id": "c-t4_3-qg6",
+      "type": "istar.ContributionLink",
+      "source": "t4_3",
+      "target": "qg6",
+      "label": "make"
+    }
+  ],
+  "display": {
+    "actor-gospl": {
+      "backgroundColor": "#E8F1FD"
+    },
+    "g0": {
+      "width": 260,
+      "height": 62,
+      "backgroundColor": "#D4EDDA"
+    },
+    "g1": {
+      "width": 190,
+      "height": 58
+    },
+    "t1_2": {
+      "width": 150,
+      "height": 55
+    },
+    "g1_1": {
+      "width": 180,
+      "height": 55
+    },
+    "t1_1a": {
+      "width": 155,
+      "height": 55
+    },
+    "t1_1b": {
+      "width": 155,
+      "height": 55
+    },
+    "g2": {
+      "width": 190,
+      "height": 58
+    },
+    "t2_1": {
+      "width": 155,
+      "height": 55
+    },
+    "t2_2": {
+      "width": 155,
+      "height": 55
+    },
+    "t2_3": {
+      "width": 155,
+      "height": 55
+    },
+    "g3": {
+      "width": 195,
+      "height": 58
+    },
+    "t3_1": {
+      "width": 160,
+      "height": 55
+    },
+    "r3_1": {
+      "width": 145,
+      "height": 48
+    },
+    "t3_2": {
+      "width": 155,
+      "height": 55
+    },
+    "t3_3": {
+      "width": 160,
+      "height": 55
+    },
+    "g4": {
+      "width": 200,
+      "height": 58
+    },
+    "t4_1": {
+      "width": 155,
+      "height": 55
+    },
+    "t4_2": {
+      "width": 155,
+      "height": 55
+    },
+    "t4_3": {
+      "width": 155,
+      "height": 55
+    },
+    "t4_4": {
+      "width": 155,
+      "height": 55
+    },
+    "qg1": {
+      "width": 155,
+      "height": 55,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg2": {
+      "width": 160,
+      "height": 55,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg3": {
+      "width": 165,
+      "height": 55,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg4": {
+      "width": 170,
+      "height": 58,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg5": {
+      "width": 170,
+      "height": 58,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg6": {
+      "width": 165,
+      "height": 58,
+      "backgroundColor": "#FFF3CD"
+    },
+    "qg7": {
+      "width": 165,
+      "height": 58,
+      "backgroundColor": "#FFF3CD"
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Mon, 07 Dec 2026 00:36:01 GMT",
+  "diagram": {
+    "width": 2700,
+    "height": 730,
+    "name": "GOSPL Goal Model (Goals 1\u20134)",
+    "customProperties": {
+      "Description": "iStar 2.0 Goal Model for GOSPL (Shareholder Governance Platform) \u2014 SA Project Sheet 2, Task 5"
+    }
+  }
+}
