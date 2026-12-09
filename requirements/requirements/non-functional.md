@@ -1,4 +1,4 @@
-# GOSPL Non-Functional Requirements (Task 8)
+# GOSPL Non-Functional Requirements 
 
 **Project:** GOSPL – Governance Shareholder Platform (Reference Company: Kesko Oyj)
 **Course:** Software Architecture Lab, WS 2026/27 – Sheet 2, Task 8
